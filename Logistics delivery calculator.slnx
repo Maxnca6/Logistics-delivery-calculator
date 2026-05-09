@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Logistics delivery calculator_Setup/Logistics delivery calculator_Setup.vdproj" Type="Installer" />
+  <Project Path="Logistics delivery calculator.csproj" Id="da181247-f733-42f3-8494-9c20a0ff8e18" />
+</Solution>
